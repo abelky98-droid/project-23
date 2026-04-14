@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Argument object in javascript</title>
+    </head>
+    <body>
+        <p>Finding the sum of numbers using arguments object</p>
+        <script>
+            function sum(){
+                var total = 0;
+                for(var i = 0; i < arguments.length; i++){
+                    total += arguments[i];
+                }
+                return total;
+            }
+            document.write("The sum of the numbers is: " + sum(100,900,500,0.5,9));
+        </script>
+    </body>
+</html>
